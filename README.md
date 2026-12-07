@@ -73,31 +73,31 @@ To reset the data: `copy data\catalog_initial.json data\catalog.json`
 ## Screenshots
 
 ### Main Menu
-![Menu](01_menu.png)
+![Menu](screenshots/01_menu.png)
 
 ### View All Books
-![View](02_view_books.png)
+![View](screenshots/02_view_books.png)
 
 ### Search (case-insensitive, partial)
-![Search](03_search.png)
+![Search](screenshots/03_search.png)
 
 ### Add Book
-![Add](04_add_book.png)
+![Add](/library_cli/screenshots/04_add_book.png)
 
 ### Validation Error
-![Validation](05_validation_error.png)
+![Validation](/library_cli/screenshots/05_validation_error.png)
 
 ### Borrow Book
-![Borrow](06_borrow.png)
+![Borrow](/library_cli/screenshots/06_borrow.png)
 
 ### No Copies Available
-![Zero copies](07_zero_copies.png)
+![Zero copies](/library_cli/screenshots/07_zero_copies.png)
 
 ### Data Persists After Restart
-![Persistence](08_persistence.png)
+![Persistence](/library_cli/screenshots/08_persistence.png)
 
 ### Return Book
-![Return](09_return.png)
+![Return](/library_cli/screenshots/09_return.png)
 
 ## Author
 
