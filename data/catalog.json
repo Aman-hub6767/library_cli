@@ -1,0 +1,81 @@
+{
+    "books": [
+        {
+            "isbn": "9780131103627",
+            "title": "The C Programming Language",
+            "author": "Brian Kernighan & Dennis Ritchie",
+            "total_copies": 3,
+            "available_copies": 3
+        },
+        {
+            "isbn": "9780132350884",
+            "title": "Clean Code",
+            "author": "Robert C. Martin",
+            "total_copies": 2,
+            "available_copies": 2
+        },
+        {
+            "isbn": "9780134685991",
+            "title": "Effective Java",
+            "author": "Joshua Bloch",
+            "total_copies": 2,
+            "available_copies": 2
+        },
+        {
+            "isbn": "9780135957059",
+            "title": "The Pragmatic Programmer",
+            "author": "David Thomas & Andrew Hunt",
+            "total_copies": 4,
+            "available_copies": 4
+        },
+        {
+            "isbn": "9780262033848",
+            "title": "Introduction to Algorithms",
+            "author": "Thomas H. Cormen",
+            "total_copies": 3,
+            "available_copies": 3
+        },
+        {
+            "isbn": "9780201633610",
+            "title": "Design Patterns",
+            "author": "Erich Gamma",
+            "total_copies": 2,
+            "available_copies": 2
+        },
+        {
+            "isbn": "9781491946008",
+            "title": "Fluent Python",
+            "author": "Luciano Ramalho",
+            "total_copies": 3,
+            "available_copies": 3
+        },
+        {
+            "isbn": "9780596517748",
+            "title": "JavaScript: The Good Parts",
+            "author": "Douglas Crockford",
+            "total_copies": 2,
+            "available_copies": 2
+        },
+        {
+            "isbn": "9780201835953",
+            "title": "The Mythical Man-Month",
+            "author": "Frederick P. Brooks Jr.",
+            "total_copies": 1,
+            "available_copies": 1
+        },
+        {
+            "isbn": "9781593279288",
+            "title": "Python Crash Course",
+            "author": "Eric Matthes",
+            "total_copies": 3,
+            "available_copies": 3
+        }
+    ],
+    "members": [
+        {
+            "member_id": "M001",
+            "name": "Rahul",
+            "borrowed_isbns": []
+        }
+    ]
+}
