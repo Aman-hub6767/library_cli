@@ -73,32 +73,32 @@ To reset the data: `copy data\catalog_initial.json data\catalog.json`
 ## Screenshots
 
 ### Main Menu
-![Menu](screenshots/01_menu.png)
+![Menu](01_menu.png)
 
 ### View All Books
-![View](screenshots/02_view_books.png)
+![View](02_view_books.png)
 
 ### Search (case-insensitive, partial)
-![Search](screenshots/03_search.png)
+![Search](03_search.png)
 
 ### Add Book
-![Add](screenshots/04_add_book.png)
+![Add](04_add_book.png)
 
 ### Validation Error
-![Validation](screenshots/05_validation_error.png)
+![Validation](05_validation_error.png)
 
 ### Borrow Book
-![Borrow](screenshots/06_borrow.png)
+![Borrow](06_borrow.png)
 
 ### No Copies Available
-![Zero copies](screenshots/07_zero_copies.png)
+![Zero copies](07_zero_copies.png)
 
 ### Data Persists After Restart
-![Persistence](screenshots/08_persistence.png)
+![Persistence](08_persistence.png)
 
 ### Return Book
-![Return](screenshots/09_return.png)
+![Return](09_return.png)
 
 ## Author
 
-Your Name
+Gyanendra Pandey
